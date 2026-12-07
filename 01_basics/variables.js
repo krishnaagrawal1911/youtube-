@@ -4,7 +4,8 @@ var account_password="krishna123@.."
 account_city="jaipur"
 account_city="bengaluru"
 let accountstate ;
-// user_id=73287387;
+// user_id=73287387;rm -f .git/hooks/pre-push
+
 {
     //let ->block scope 
     //var->function scope 
