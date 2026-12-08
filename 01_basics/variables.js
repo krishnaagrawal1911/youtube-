@@ -12,3 +12,23 @@ let accountstate ;
 }
   
 console.table([user_id,account_email,account_password,account_city,accountstate]);
+/// memory
+
+// // stack and heap
+// // stack (primitive);
+// // heap (non primitive);
+let a = 10;
+let b = a;
+
+b = 20;
+
+console.log(a); // 10
+console.log(b); // 20
+let obj1 = { name: "Krishna" };
+
+let obj2 = obj1;
+
+obj2.name = "Rahul";
+
+console.log(obj1.name); // Rahul
+console.log(obj2.name); // Rahul
